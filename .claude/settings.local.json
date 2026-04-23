@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx expo:*)",
+      "Bash(npx tsc:*)",
+      "Bash(curl -s \"https://itunes.apple.com/search?term=top+hits+2024&media=music&entity=song&limit=2\" -o /tmp/itunes.json)",
+      "Bash(echo \"---status $?---\")",
+      "Read(//tmp/**)",
+      "Bash(curl -s -I \"https://itunes.apple.com/search?term=top+hits&media=music&entity=song&limit=1\")",
+      "Bash(curl -s -H \"Origin: http://localhost:8081\" -I \"https://itunes.apple.com/search?term=top+hits&media=music&entity=song&limit=1\")",
+      "Bash(curl -s -D- -H \"Origin: http://localhost:8081\" \"https://itunes.apple.com/search?term=top+hits&media=music&entity=song&limit=1\" -o /dev/null)",
+      "Bash(curl -s -H \"Origin: http://localhost:8081\" -D- \"https://api.allorigins.win/raw?url=https%3A%2F%2Fitunes.apple.com%2Fsearch%3Fterm%3Dtop%2Bhits%26media%3Dmusic%26entity%3Dsong%26limit%3D1\" -o /tmp/o.json)",
+      "Bash(curl -s -H \"Origin: http://localhost:8081\" -D- \"https://corsproxy.io/?https%3A%2F%2Fitunes.apple.com%2Fsearch%3Fterm%3Dtop%2Bhits%26media%3Dmusic%26entity%3Dsong%26limit%3D1\" -o /tmp/o.json)",
+      "Bash(curl -s -H \"Origin: http://localhost:8081\" -D- \"https://api.codetabs.com/v1/proxy?quest=https%3A%2F%2Fitunes.apple.com%2Fsearch%3Fterm%3Dtop%2Bhits%26media%3Dmusic%26entity%3Dsong%26limit%3D1\" -o /tmp/o.json)",
+      "Bash(curl -sL -H \"Origin: http://localhost:8081\" -D/tmp/h \"https://api.codetabs.com/v1/proxy/?quest=https%3A%2F%2Fitunes.apple.com%2Fsearch%3Fterm%3Dtop%2Bhits%26media%3Dmusic%26entity%3Dsong%26limit%3D1\" -o /tmp/o.json)",
+      "Bash(xargs ls *)",
+      "Bash(echo \"EXIT=$?\")",
+      "Bash(npm install *)"
+    ]
+  }
+}
